@@ -125,7 +125,6 @@ Unverified RAM slots, maximum RAM capacity, SSD interface, GPU upgrade compatibi
 
 ## Known limitations
 
-- Live Linux hardware has not been claimed or tested in this Windows development environment unless you run and verify the test environment on Linux.
 - A DIMM slot count is not inferred from `MemTotal`.
 - Maximum motherboard RAM capacity and upgrade compatibility require reliable manufacturer or DMI data.
 - Storage interface/classification is best-effort and depends on `lsblk` fields.
