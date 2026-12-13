@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Linux Hardware Assistant</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="header">
+      <div>
+        <p class="eyebrow">SYSTEM INSIGHT</p>
+        <h1>Linux Hardware Assistant</h1>
+        <p class="subtitle">Ask grounded questions about the hardware detected on this machine.</p>
+      </div>
+      <button id="reset-button" class="secondary-button" type="button">Clear chat</button>
+    </header>
+
+    <section id="chat" class="chat" aria-live="polite"></section>
+
+    <section class="suggestions" aria-label="Example questions">
+      <button type="button" data-question="How much RAM do I have?">How much RAM?</button>
+      <button type="button" data-question="Which processor am I using?">Which CPU?</button>
+      <button type="button" data-question="Which GPU do I have?">Which GPU?</button>
+      <button type="button" data-question="Is my SSD NVMe or SATA?">SSD interface?</button>
+      <button type="button" data-question="How much disk space is available?">Disk space</button>
+    </section>
+
+    <form id="chat-form" class="composer">
+      <label class="sr-only" for="message">Ask a hardware question</label>
+      <input id="message" name="message" maxlength="2000" autocomplete="off"
+             placeholder="Ask about your hardware..." required>
+      <button id="send-button" type="submit">Send</button>
+    </form>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
